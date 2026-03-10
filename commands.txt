@@ -1,0 +1,4 @@
+1. From your project root:
+    cd android
+    ./gradlew signingReport.
+2. Scroll to the top of output, see the fingerprints. Debug fingerprint is used for locally-built debug APK, release fingerprint is used for release APK.
